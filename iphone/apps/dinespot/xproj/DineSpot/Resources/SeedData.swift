@@ -3347,7 +3347,7 @@ enum SeedData {
         let dinnerHours = [17, 18, 19, 20, 21]
         let extendedHours = [16, 17, 18, 19, 20, 21, 22]
         let partySizes = [2, 4, 6, 8]
-        let horizonDays = 14
+        let horizonDays = 31
 
         for dayOffset in 0..<horizonDays {
             // Weekend days (offset 0 = today; check if it's a weekend)
